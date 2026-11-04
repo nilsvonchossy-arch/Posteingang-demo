@@ -1,0 +1,24 @@
+# --- Geheimnisse: NIEMALS committen ---
+# Lokale Schlüsseldatei (API-Schlüssel unter DEMO_CLAUDE_KEY)
+.env
+# Varianten wie .env.local ebenfalls ausschließen ...
+.env.*
+# ... aber die Vorlage ohne echten Schlüssel darf ins Repo
+!.env.example
+# Streamlit-Secrets (Schlüssel und Passwort für die Cloud, ab Phase 6)
+.streamlit/secrets.toml
+
+# --- Virtuelle Umgebung ---
+venv/
+.venv/
+env/
+
+# --- Python-Zwischendateien ---
+__pycache__/
+*.py[cod]
+
+# --- Editor und Betriebssystem ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

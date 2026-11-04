@@ -1,0 +1,6 @@
+# Offizielles Anthropic-Python-SDK (Claude-API)
+anthropic>=2.4,<3
+# Weboberfläche für die Demo
+streamlit>=1.66,<2
+# Lädt den API-Schlüssel aus der .env-Datei
+python-dotenv>=1.2,<2
