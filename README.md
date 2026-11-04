@@ -12,10 +12,11 @@ Der vollständige Plan steht in [BAUPLAN.md](BAUPLAN.md), die Arbeitsregeln in [
 | Phase | Inhalt | Status |
 |---|---|---|
 | 0 | Setup | ✅ erledigt |
-| 1 | Testdaten | offen |
+| 1 | Testdaten | ✅ erledigt (Labels manuell geprüft) |
 | 2 | Klassifizierer und Messung | offen |
 | 3 | Antwortentwürfe | offen |
 | 4 | Oberfläche | offen |
+| 4b | Lernen aus Korrekturen (Ergänzung E3 im Bauplan) | offen |
 | 5 | Härtetest | offen |
 | 6 | Veröffentlichen und Video | offen |
 
@@ -99,11 +100,12 @@ Posteingang-demo/
 ├── pipeline/           # KI-Aufrufe und Notfall-Regel (ab Phase 2)
 ├── prompts/            # Systemprompts (ab Phase 2)
 ├── data/
-│   └── wissen/         # Hausordnung, FAQ, Objekte (ab Phase 1)
+│   ├── mails.json      # 20 erfundene Testmails + erwartete Labels
+│   └── wissen/         # Hausordnung, FAQ, Objekte
 ├── requirements.txt
 ├── .env.example        # Vorlage für .env, ohne echten Schlüssel
 ├── .gitignore
 └── README.md
 ```
 
-`app.py`, `eval.py` und die Testmails kommen in den jeweiligen Phasen dazu.
+`app.py`, `eval.py` und die Prompts kommen in den jeweiligen Phasen dazu.

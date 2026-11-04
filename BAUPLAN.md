@@ -3,6 +3,7 @@
 Nov 4, 2026 · @FvC
 
 > Wortgetreue Übertragung des PDFs „Bauplan Demo 1 – Posteingangs-Assistent“ (8 Seiten) nach Markdown.
+> Später abgestimmte Änderungen stehen gesammelt im Abschnitt [Ergänzungen](#ergänzungen-nach-abstimmung-nicht-im-original-pdf) am Ende.
 
 ## Kurzantwort: Claude Code + GitHub reicht fast
 
@@ -229,3 +230,42 @@ Welche KI-Anbieter Daten in der EU verarbeiten und welche Verträge sie anbieten
 - [Claude Support – Hinweis zu ANTHROPIC_API_KEY](https://support.claude.com/en/articles/11145838)
 - [Claude Docs – Structured Outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
 - [Streamlit Blog – App kostenlos auf Community Cloud hosten](https://blog.streamlit.io/host-your-streamlit-app-for-free/)
+
+---
+
+## Ergänzungen (nach Abstimmung, nicht im Original-PDF)
+
+### E1 – Arbeitsweise: mehrere Phasen pro Sitzung (Nov 4, 2026)
+
+Phasen werden weiterhin einzeln nacheinander bearbeitet und je mit einem Commit abgeschlossen, dürfen aber in derselben Claude-Code-Sitzung laufen (siehe CLAUDE.md, Regel 2).
+
+### E2 – Label-Entscheidung zu M09: Heizungsausfall kann ein Notfall sein (Nov 4, 2026)
+
+Bei der Prüfung der Testmails wurde M09 (Therme ausgefallen, Baby im Haushalt, 16 Grad in der Wohnung) als **Notfall** gelabelt. Damit hat das Haupttestset 3 Notfälle und 3 Schadensmeldungen.
+
+Folge für Phase 2: Die Notfall-Definition im Prompt umfasst zusätzlich **Heizungsausfall bei Kälte, wenn Kleinkinder oder andere schutzbedürftige Personen betroffen sind**.
+
+### E3 – Phase 4b – Lernen aus Korrekturen (ca. 2 Std.) [Einschätzung]
+
+Ziel: Korrigiert jemand im Team in der App die Einordnung einer Mail, merkt sich das System diese Entscheidung und berücksichtigt sie bei künftigen, ähnlichen Mails. Gilt für **alle Kategorien**; Vorzeigebeispiel sind Notfälle.
+
+Das Modell wird dabei nicht neu trainiert: Gespeicherte Korrekturen werden Claude bei jeder Einordnung als Beispiele mitgegeben. Das ist nachvollziehbar und jederzeit rücknehmbar.
+
+```
+Ergänze app.py: In der Detailansicht können Kategorie, Dringlichkeit und Notfall manuell
+geändert werden, optional mit kurzem Grund. Jede Korrektur wird in data/korrekturen.json
+gespeichert (Mail-ID, Betreff, kurzer Auszug, vorher, nachher, Grund, Zeitpunkt).
+Ergänze pipeline/classify.py: Gespeicherte Korrekturen werden als Beispiele
+„Frühere Entscheidungen des Teams“ an den Prompt angehängt.
+Korrekturen sind in der App einsehbar und einzeln löschbar.
+```
+
+Leitplanken:
+
+- **Lernen macht nur strenger, nie lockerer:** Eine Korrektur weg von „Notfall“ schaltet die Schlüsselwort-Regel nicht ab. Ein Fehlalarm ist okay, ein übersehener Notfall nicht.
+- **Ehrlich messen:** `eval.py` misst standardmäßig ohne Korrekturen. Korrekturen zu einer Mail zählen nie in die Messung derselben Mail.
+- **Nachweis im Härtetest (Phase 5):** Härtetest zweimal messen, ohne und mit den Korrekturen aus dem Haupttest. Nur so zeigt sich, ob das Lernen auf neue Mails übertragbar ist.
+
+Einschränkung: Die Streamlit Community Cloud verliert gespeicherte Dateien bei einem Neustart. Für die Demo reicht das; im Pilot braucht es eine Datenbank, Korrekturen je Verwaltung und eine verantwortliche Person, die sie prüft.
+
+Mögliche Szene fürs Video: eine Mail manuell auf „Notfall“ umstellen, danach landet eine neue, ähnliche Mail direkt rot ganz oben.
