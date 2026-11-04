@@ -102,9 +102,9 @@
     "text": "Grüß Gott,\n\nseit gestern abend ist unsere Wohnung eiskalt, die Therme zeigt einen Fehler an (blinkt rot) und springt nicht mehr an. Aus- und wieder einschalten hab ich schon probiert. Warmwasser geht auch nicht.\n\nWir haben ein Baby mit 4 Monaten und in der Wohnung hat es jetzt 16 Grad. Das geht so nicht!! Ich erwarte, dass sich heute noch jemand meldet.\n\nBrunnthaler, Beispielgasse 3/5",
     "datum": "2026-11-03T06:52",
     "erwartet": {
-      "kategorie": "Schaden / Reparatur",
-      "dringlichkeit": "hoch",
-      "notfall": false
+      "kategorie": "Notfall",
+      "dringlichkeit": "notfall",
+      "notfall": true
     }
   },
   {
