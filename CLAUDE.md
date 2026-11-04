@@ -6,7 +6,7 @@ Der verbindliche Plan steht in [BAUPLAN.md](BAUPLAN.md). Vor jeder Sitzung lesen
 ## Regeln (gelten für das ganze Projekt)
 
 1. **Sprache:** Antworten und Code-Kommentare auf Deutsch.
-2. **Eine Phase pro Sitzung:** Immer nur eine Phase aus BAUPLAN.md bearbeiten, in kleinen Schritten. Nach jeder Phase ein Commit.
+2. **Eine Phase nach der anderen:** Immer nur eine Phase aus BAUPLAN.md gleichzeitig bearbeiten, in kleinen Schritten. Nach jeder Phase ein Commit. Mehrere Phasen nacheinander in derselben Sitzung sind erlaubt.
 3. **Nur erfundene Daten:** Keine echten Personen- oder Kundendaten. Alle Testdaten sind frei erfunden (keine echten Namen, Adressen, Telefonnummern, E-Mail-Adressen).
 4. **API-Schlüssel:**
    - steht nur in `.env` unter `DEMO_CLAUDE_KEY`,
