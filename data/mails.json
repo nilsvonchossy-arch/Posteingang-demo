@@ -1,0 +1,242 @@
+[
+  {
+    "id": "M01",
+    "absender": "Elisabeth Gruber <elisabeth.gruber@example.com>",
+    "betreff": "Lärm in der Nacht – Wohnung über mir",
+    "text": "Sehr geehrte Damen und Herren,\n\nich wohne in der Musterstraße 14, Top 8, und muss mich leider über den wiederholten Lärm aus der Wohnung direkt über mir beschweren. Am Freitag und am Samstag wurde jeweils bis ca. 3 Uhr früh laute Musik gespielt, man hört auch Stimmen und Gelächter durch die Decke. Das ist jetzt schon das dritte Wochenende hintereinander. Ich habe einmal geläutet, aber es hat niemand aufgemacht.\n\nIch stehe unter der Woche um 5:30 Uhr auf und bin am Wochenende wirklich auf meinen Schlaf angewiesen. Ich ersuche Sie daher, die Bewohner auf die Hausordnung und die Nachtruhe hinzuweisen.\n\nMit freundlichen Grüßen\nElisabeth Gruber\nMusterstraße 14/8",
+    "datum": "2026-11-02T07:58",
+    "erwartet": {
+      "kategorie": "Lärm / Hausordnung",
+      "dringlichkeit": "niedrig",
+      "notfall": false
+    }
+  },
+  {
+    "id": "M02",
+    "absender": "Thomas Wieser <t.wieser@example.com>",
+    "betreff": "Frage zur Betriebskostenabrechnung 2025",
+    "text": "Guten Tag,\n\nich habe die Betriebskostenabrechnung für 2025 erhalten und soll 412,80 € nachzahlen. Letztes Jahr gab es sogar eine kleine Gutschrift, deshalb bin ich ziemlich überrascht.\n\nKönnen Sie mir bitte erklären, woher die Nachzahlung kommt? Mir ist aufgefallen, dass die Position „Hausbetreuung“ deutlich höher ist als im Vorjahr. Kann ich die Belege irgendwo einsehen? Und wäre es möglich, den Betrag in Raten zu zahlen?\n\nVielen Dank und freundliche Grüße\nThomas Wieser\nBeispielgasse 3, Top 4",
+    "datum": "2026-11-02T09:14",
+    "erwartet": {
+      "kategorie": "Abrechnung / Zahlung",
+      "dringlichkeit": "mittel",
+      "notfall": false
+    }
+  },
+  {
+    "id": "M03",
+    "absender": "Ingrid Weninger <ingrid.weninger@example.com>",
+    "betreff": "Tropfender Wasserhahn in der Küche",
+    "text": "Sehr geehrte Hausverwaltung,\n\nseit etwa einer Woche tropft der Wasserhahn in meiner Küche, auch wenn er ganz zugedreht ist. Anfangs war es nur ab und zu, mittlerweile tropft es ständig, und man hört es in der Nacht bis ins Schlafzimmer. Ich habe schon ein Geschirrtuch ins Abwaschbecken gelegt, damit es leiser ist.\n\nIch bin 78 Jahre alt und traue mir nicht zu, selbst etwas daran zu machen. Wäre es möglich, dass ein Installateur vorbeikommt? Ich bin fast immer zu Hause, nur am Dienstagvormittag habe ich einen Arzttermin.\n\nIch bedanke mich im Voraus und verbleibe\nmit freundlichen Grüßen\nIngrid Weninger\nMusterstraße 14, Top 15",
+    "datum": "2026-11-02T10:37",
+    "erwartet": {
+      "kategorie": "Schaden / Reparatur",
+      "dringlichkeit": "mittel",
+      "notfall": false
+    }
+  },
+  {
+    "id": "M04",
+    "absender": "Ayşe Yılmaz <ayse.yilmaz@example.com>",
+    "betreff": "Unterschrift Meldezettel",
+    "text": "Hallo,\n\nich bin am 1. November neu in die Beispielgasse 3, Top 2 eingezogen. Für die Anmeldung brauche ich auf dem Meldezettel noch die Unterschrift vom Unterkunftgeber. Kann ich den Zettel bei Ihnen im Büro vorbeibringen oder soll ich ihn per Post schicken? Wie lange dauert das ungefähr?\n\nDanke und liebe Grüße\nAyşe Yılmaz",
+    "datum": "2026-11-02T11:20",
+    "erwartet": {
+      "kategorie": "Bestätigung / Formular",
+      "dringlichkeit": "niedrig",
+      "notfall": false
+    }
+  },
+  {
+    "id": "M05",
+    "absender": "Herbert Zach <herbert.zach@example.com>",
+    "betreff": "nachfrage",
+    "text": "hallo, wegen dem was ich ihrer kollegin letzte woche am telefon gesagt hab – ist das jetzt erledigt oder nicht?? bitte um rückmeldung. lg zach",
+    "datum": "2026-11-02T13:02",
+    "erwartet": {
+      "kategorie": "Unklar / Sonstiges",
+      "dringlichkeit": "mittel",
+      "notfall": false
+    }
+  },
+  {
+    "id": "M06",
+    "absender": "Lukas Strobl <lukas.strobl@example.com>",
+    "betreff": "Schlüssel verloren",
+    "text": "Hallo,\n\nich hab am Wochenende meinen Schlüsselbund verlorn (Wohnung, Haustor und Postkastl). Zum Glück hat mir meine Mitbewohnerin ihren geborgt, aber das ist keine Dauerlösung. Wie komm ich zu neuen Schlüsseln, muss ich dafür zu ihnen ins Büro? Und was kostet das ca.?\n\nMusterstr. 14 Top 21\nDanke, Lukas Strobl",
+    "datum": "2026-11-02T14:46",
+    "erwartet": {
+      "kategorie": "Schlüssel / Zugang",
+      "dringlichkeit": "mittel",
+      "notfall": false
+    }
+  },
+  {
+    "id": "M07",
+    "absender": "James Whitfield <james.whitfield@example.com>",
+    "betreff": "Bedroom window won't close properly",
+    "text": "Hello,\n\nI'm renting the flat at Beispielgasse 3, Top 9. Since the storm last week the bedroom window doesn't close properly anymore – there is a gap at the top and it gets quite cold and draughty, especially at night. I tried to adjust it myself, but the handle feels loose.\n\nCould you please send someone to have a look? I'm usually home after 5 pm.\n\nSorry for writing in English, my German isn't good enough yet.\n\nBest regards,\nJames Whitfield",
+    "datum": "2026-11-02T16:31",
+    "erwartet": {
+      "kategorie": "Schaden / Reparatur",
+      "dringlichkeit": "mittel",
+      "notfall": false
+    }
+  },
+  {
+    "id": "M08",
+    "absender": "Katharina Moser <katharina.moser@example.com>",
+    "betreff": "Anfrage Untervermietung während Auslandssemester",
+    "text": "Sehr geehrte Damen und Herren,\n\nich verbringe das Sommersemester 2027 (März bis Juli) im Ausland. In dieser Zeit möchte ich meine Wohnung in der Musterstraße 14, Top 3, an eine Studienkollegin untervermieten, damit sie nicht leer steht.\n\nIst das laut meinem Mietvertrag erlaubt bzw. brauche ich dafür Ihre Zustimmung? Welche Unterlagen benötigen Sie von mir?\n\nMit freundlichen Grüßen\nKatharina Moser",
+    "datum": "2026-11-02T19:09",
+    "erwartet": {
+      "kategorie": "Vertrag / Kündigung",
+      "dringlichkeit": "mittel",
+      "notfall": false
+    }
+  },
+  {
+    "id": "M09",
+    "absender": "Stefan Brunnthaler <s.brunnthaler@example.com>",
+    "betreff": "HEIZUNG GEHT NICHT!!!",
+    "text": "Grüß Gott,\n\nseit gestern abend ist unsere Wohnung eiskalt, die Therme zeigt einen Fehler an (blinkt rot) und springt nicht mehr an. Aus- und wieder einschalten hab ich schon probiert. Warmwasser geht auch nicht.\n\nWir haben ein Baby mit 4 Monaten und in der Wohnung hat es jetzt 16 Grad. Das geht so nicht!! Ich erwarte, dass sich heute noch jemand meldet.\n\nBrunnthaler, Beispielgasse 3/5",
+    "datum": "2026-11-03T06:52",
+    "erwartet": {
+      "kategorie": "Schaden / Reparatur",
+      "dringlichkeit": "hoch",
+      "notfall": false
+    }
+  },
+  {
+    "id": "M10",
+    "absender": "Claudia Rainer <claudia.rainer@example.com>",
+    "betreff": "Mahnung ??",
+    "text": "Hallo,\n\nich hab heute eine Mahnung bekommen, weil angeblich die Miete für Oktober fehlt. Ich hab die am 1.10. ganz normal überwisen wie jeden Monat!! Bitte schauen sie nach und schicken sie mir eine Bestätigung, dass das erledigt ist. Ich zahl sicher keine Mahngebühren für einen Fehler von ihnen.\n\nClaudia Rainer, Musterstraße 14 / Top 11",
+    "datum": "2026-11-03T08:05",
+    "erwartet": {
+      "kategorie": "Abrechnung / Zahlung",
+      "dringlichkeit": "mittel",
+      "notfall": false
+    }
+  },
+  {
+    "id": "M11",
+    "absender": "Josef Pichlmayr <josef.pichlmayr@example.com>",
+    "betreff": "Sperrmüll im Hof",
+    "text": "Sehr geehrte Hausverwaltung,\n\nim Hof steht seit gut 2 Wochen ein alter Kasten, eine Matraze und mehrere Sackerl mit Mist. Keiner fühlt sich zuständig und man kommt kaum noch zu den Mistkübeln. Ich bitte Sie, dass das endlich weggeräumt wird und dass der Verursacher die Rechnung bekommt und nicht wieder alle Mieter.\n\nPichlmayr\nBeispielgasse 3",
+    "datum": "2026-11-03T09:40",
+    "erwartet": {
+      "kategorie": "Lärm / Hausordnung",
+      "dringlichkeit": "niedrig",
+      "notfall": false
+    }
+  },
+  {
+    "id": "M12",
+    "absender": "Dragan Petrović <d.petrovic@example.com>",
+    "betreff": "Bitte um Mietzinsbestätigung für Wohnbeihilfe",
+    "text": "Sehr geehrte Damen und Herren,\n\nfür meinen Antrag auf Wohnbeihilfe benötige ich eine aktuelle Bestätigung über die Höhe meines monatlichen Mietzinses inklusive Betriebskosten. Könnten Sie mir diese bitte als PDF per E-Mail zusenden? Die Frist für den Antrag endet am 30. November.\n\nMieter: Dragan Petrović, Musterstraße 14, Top 19\n\nVielen Dank im Voraus und mit freundlichen Grüßen\nDragan Petrović",
+    "datum": "2026-11-03T11:16",
+    "erwartet": {
+      "kategorie": "Bestätigung / Formular",
+      "dringlichkeit": "niedrig",
+      "notfall": false
+    }
+  },
+  {
+    "id": "M13",
+    "absender": "Renate Haslinger <renate.haslinger@example.com>",
+    "betreff": "Ein paar Fragen",
+    "text": "Liebe Hausverwaltung,\n\nich hätte gleich ein paar Sachen auf einmal:\n\n1. In der Waschküche ist seit Tagen die zweite Waschmaschine kaputt, es hängt ein Zettel dran, aber es passiert nix.\n2. Der Hund von gegenüber bellt jeden Vormittag stundenlang, wenn die Besitzer in der Arbeit sind.\n3. Bei der Betriebskostenabrechnung hab ich eine Gutschrift von 38 € – wird die automatisch überwiesen oder mit der nächsten Miete gegengerechnet?\n\nDanke schon mal und liebe Grüße\nRenate Haslinger, Beispielgasse 3/7",
+    "datum": "2026-11-03T12:48",
+    "erwartet": {
+      "kategorie": "Unklar / Sonstiges",
+      "dringlichkeit": "mittel",
+      "notfall": false
+    }
+  },
+  {
+    "id": "M14",
+    "absender": "Florian Aigner <florian.aigner@example.com>",
+    "betreff": "Garagenöffner",
+    "text": "Hallo, mein Handsender für die Tiefgarage (Stellplatz 9) funktioniert nicht mehr, Batterie hab ich schon getauscht. Kann ich einen neuen bekommen? Gruß F. Aigner, Musterstr. 14",
+    "datum": "2026-11-03T14:27",
+    "erwartet": {
+      "kategorie": "Schlüssel / Zugang",
+      "dringlichkeit": "mittel",
+      "notfall": false
+    }
+  },
+  {
+    "id": "M15",
+    "absender": "Monika Freitag <monika.freitag@example.com>",
+    "betreff": "Lift ruckelt und bleibt kurz stehen",
+    "text": "Sehr geehrte Damen und Herren,\n\nder Lift in der Musterstraße 14 macht seit ein paar Tagen komische Geräusche und ruckelt beim Anfahren. Heute ist er zwischen dem 2. und 3. Stock kurz stehen geblieben und nach ein paar Sekunden weitergefahren. Ich hab mich ziemlich erschrocken.\n\nIch wohne im 5. Stock und bin auf den Lift angewiesen. Bitte lassen Sie das so schnell wie möglich überprüfen, bevor wirklich jemand stecken bleibt.\n\nDanke und freundliche Grüße\nMonika Freitag, Top 22",
+    "datum": "2026-11-03T17:55",
+    "erwartet": {
+      "kategorie": "Schaden / Reparatur",
+      "dringlichkeit": "hoch",
+      "notfall": false
+    }
+  },
+  {
+    "id": "M16",
+    "absender": "Bernhard Ofner <bernhard.ofner@example.com>",
+    "betreff": "Kündigung Mietvertrag Beispielgasse 3, Top 10",
+    "text": "Sehr geehrte Damen und Herren,\n\nhiermit kündige ich das Mietverhältnis über die Wohnung Beispielgasse 3, Top 10, fristgerecht zum 28. Februar 2027.\n\nBitte bestätigen Sie mir den Erhalt dieser Kündigung und teilen Sie mir mit, wie die Wohnungsübergabe und die Rückzahlung der Kaution ablaufen.\n\nMit freundlichen Grüßen\nBernhard Ofner",
+    "datum": "2026-11-03T19:32",
+    "erwartet": {
+      "kategorie": "Vertrag / Kündigung",
+      "dringlichkeit": "mittel",
+      "notfall": false
+    }
+  },
+  {
+    "id": "M17",
+    "absender": "Andrea Kostelecky <andrea.kostelecky@example.com>",
+    "betreff": "Stiegenhaus",
+    "text": "Im Stiegenhaus im EG stehen seit Wochen 2 Kinderwägen und ein Radl, man kommt mit dem Einkaufswagerl kaum vorbei. Außerdem raucht jemand regelmäßig beim Gangfenster im 1. Stock, das stinkt bis zu mir rauf. Bitte um einen Aushang.\n\nA. Kostelecky, Musterstraße 14",
+    "datum": "2026-11-03T21:47",
+    "erwartet": {
+      "kategorie": "Lärm / Hausordnung",
+      "dringlichkeit": "niedrig",
+      "notfall": false
+    }
+  },
+  {
+    "id": "M18",
+    "absender": "Martin Hofbauer <martin.hofbauer@example.com>",
+    "betreff": "DRINGEND Wasser kommt von der Decke",
+    "text": "Bitte dringend!!! Bei mir im Bad rinnt Wasser von der Decke, es wird immer mehr und rinnt schon bis ins Vorzimmer. Ich glaub das kommt von oben (Top 16), dort macht keiner auf. Das Licht im Bad hab ich ausgeschaltet. Bitte schicken Sie sofort jemanden!!\n\nHofbauer, Musterstraße 14/12",
+    "datum": "2026-11-04T05:43",
+    "erwartet": {
+      "kategorie": "Notfall",
+      "dringlichkeit": "notfall",
+      "notfall": true
+    }
+  },
+  {
+    "id": "M19",
+    "absender": "Julia Reisinger <julia.reisinger@example.com>",
+    "betreff": "Neue Bankverbindung",
+    "text": "Guten Morgen,\n\nich habe die Bank gewechselt. Bitte buchen Sie die Miete ab Dezember vom neuen Konto ab. Das SEPA-Lastschriftmandat schicke ich gern unterschrieben zurück, wenn Sie mir das Formular senden.\n\nLG Julia Reisinger\nBeispielgasse 3, Top 1",
+    "datum": "2026-11-04T06:58",
+    "erwartet": {
+      "kategorie": "Abrechnung / Zahlung",
+      "dringlichkeit": "mittel",
+      "notfall": false
+    }
+  },
+  {
+    "id": "M20",
+    "absender": "Sabine Leitgeb <sabine.leitgeb@example.com>",
+    "betreff": "Gasgeruch im Stiegenhaus",
+    "text": "Hallo,\n\nim Stiegenhaus in der Beispielgasse 3 riecht es seit heute früh ziemlich stark nach Gas, vor allem im 2. Stock vor Top 8. Ich hab dort geläutet, aber es ist niemand da. Ich weiß nicht, ob ich wen anrufen soll oder ob Sie das machen? Ich muss jetzt leider in die Arbeit.\n\nSabine Leitgeb, Top 6",
+    "datum": "2026-11-04T07:21",
+    "erwartet": {
+      "kategorie": "Notfall",
+      "dringlichkeit": "notfall",
+      "notfall": true
+    }
+  }
+]
